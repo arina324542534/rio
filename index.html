@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Новости Алматы + Геолокация + Карта</title>
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Простые стили для новостной ленты */
+        .news-container ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .news-container li {
+            margin: 10px 0;
+        }
+
+        .news-container a {
+            text-decoration: none;
+            color: #007bff;
+            font-weight: bold;
+        }
+
+        .news-container a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Новости Алматы</h1>
+
+    <div class="location-box">
+        <h2>Ваше местоположение:</h2>
+        <p id="location">Определяем...</p>
+
+        <div id="map" style="height: 300px;"></div>
+    </div>
+
+    <div class="news-container">
+        <h2>Последние новости</h2>
+        <div id="news-list">
+            <ul>
+                <li><a href="news1.html">Новость 1: Событие в Алматы</a></li>
+                <li><a href="news2.html">Новость 2: Транспортные обновления</a></li>
+                <li><a href="news3.html">Новость 3: Погода и предупреждения</a></li>
+                <li><a href="news4.html">Новость 4: Культурные мероприятия</a></li>
+            </ul>
+        </div>
+    </div>
+
+</div>
+
+<!-- Leaflet JS -->
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="geolocation.js"></script>
+</body>
+</html>
